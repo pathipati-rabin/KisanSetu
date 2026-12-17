@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Kisan Setu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="/" class="logo">
+                    <i class="fas fa-seedling"></i>
+                    <h1>Kisan Setu - Crop Advisory Chatbot</h1>
+                </a>
+                <div class="header-nav">
+                    <a href="/" class="nav-btn"><i class="fas fa-comments"></i> Guest Chat</a>
+                    <a href="/signup.html" class="nav-btn nav-btn-primary"><i class="fas fa-user-plus"></i> Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-page-wrapper">
+        <section class="auth-card">
+            <div class="auth-card-header">
+                <i class="fas fa-seedling"></i>
+                <h2>Farmer Sign In</h2>
+                <p>Sign in to load your saved language, location, and chat history.</p>
+            </div>
+
+            <form class="auth-form" id="loginForm">
+                <div id="authFeedback" class="auth-feedback"></div>
+
+                <div class="form-group">
+                    <label for="phoneInput">10-Digit Mobile Number</label>
+                    <input type="tel" id="phoneInput" placeholder="e.g., 9876543210" maxlength="15" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="passwordInput">Password / PIN</label>
+                    <input type="password" id="passwordInput" placeholder="Enter your password or PIN" required>
+                </div>
+
+                <button type="submit" class="auth-submit-btn" id="authSubmitBtn">Sign In</button>
+            </form>
+
+            <div class="auth-footer-links">
+                <span>New to Kisan Setu? <a href="/signup.html">Create a Farmer Account</a></span>
+                <span><a href="/">Continue without signing in (Guest Mode)</a></span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Kisan Setu - Smart Crop Advisory System</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/pages/authPage.js"></script>
+</body>
+</html>
