@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Local user data
+backend/data/users.json
+backend/data/chats.json
+backend/data/.auth-secret
+
+# Vercel local configuration
+.vercel/
