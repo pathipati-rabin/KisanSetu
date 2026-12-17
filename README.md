@@ -237,7 +237,7 @@ Deployment setup includes:
 
 ### Live Application
 
-🌐 **[https://kisan-setu-n6w33gdtc-pathipatirabin-8348s-projects.vercel.app/](https://kisan-setu-n6w33gdtc-pathipatirabin-8348s-projects.vercel.app/)**
+🌐 **[https://kisan-setu-n6w33gdtc-pathipatirabin-8348s-projects.vercel.app/]([https://kisan-setu-n6w33gdtc-pathipatirabin-8348s-projects.vercel.app/](https://kisan-setu-l30ry6n1q-pathipatirabin-8348s-projects.vercel.app/))**
 
 ## 🔮 Future Enhancements
 
